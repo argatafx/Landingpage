@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PT Bergas Agung Group - Spesialis Ekspor Limestone & Piropilit</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <img src="logo-placeholder.png" alt="PT Bergas Agung Group Logo">
+                <span>PT Bergas Agung Group</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#about">Tentang Kami</a></li>
+                <li><a href="#products">Produk</a></li>
+                <li><a href="#advantages">Keunggulan</a></li>
+                <li><a href="#contact">Kontak</a></li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero-section">
+        <div class="hero-content">
+            <h1>Spesialis Ekspor Limestone & Piropilit langsung dari Sumbernya</h1>
+            <p>Produk siap ekspor, kualitas stabil, pengiriman efisien</p>
+            <a href="#contact" class="btn btn-primary">Hubungi Kami</a>
+        </div>
+    </header>
+
+    <!-- Video Section -->
+    <section class="video-section">
+        <div class="container">
+            <h2>Lihat Operasi Tambang Kami</h2>
+            <p>Saksikan proses penambangan limestone yang modern dan berkelanjutan</p>
+            <div class="video-container">
+                <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allowfullscreen></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Image Slider Section -->
+    <section class="slider-section">
+        <div class="container">
+            <h2>Galeri Operasi Tambang</h2>
+            <div class="image-slider">
+                <div class="slider-container">
+                    <div class="slide active">
+                        <img src="mining-slide1.jpg" alt="Limestone Quarry Operation">
+                        <div class="slide-content">
+                            <h3>Operasi Quarry Modern</h3>
+                            <p>Penambangan limestone dengan teknologi terdepan dan ramah lingkungan</p>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <img src="mining-slide2.jpg" alt="Processing Facility">
+                        <div class="slide-content">
+                            <h3>Fasilitas Pengolahan</h3>
+                            <p>Sistem pengolahan dan crushing dengan kontrol kualitas ketat</p>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <img src="mining-slide3.jpg" alt="Quality Control">
+                        <div class="slide-content">
+                            <h3>Kontrol Kualitas</h3>
+                            <p>Laboratorium modern untuk memastikan standar kualitas internasional</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="slider-controls">
+                    <button class="prev-btn" onclick="changeSlide(-1)">❮</button>
+                    <button class="next-btn" onclick="changeSlide(1)">❯</button>
+                </div>
+                <div class="slider-dots">
+                    <span class="dot active" onclick="currentSlide(1)"></span>
+                    <span class="dot" onclick="currentSlide(2)"></span>
+                    <span class="dot" onclick="currentSlide(3)"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about-section container">
+        <h2>Tentang Kami</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <h3>CORP</h3>
+                <p>PT Bergas Agung Group adalah Perusahaan yang menyediakan produk hasil tambang. Kami mengkhususkan diri dalam penyediaan Limestone dan Piropilit yang telah melalui proses seleksi dan pengolahan ketat, menjamin kualitas, keamanan, serta kepatuhan terhadap standar lingkungan.</p>
+                <h3>VISION</h3>
+                <p>Menjadi pemimpin dalam ekspor Limestone berkelanjutan di Asia Tenggara pada tahun 2030, dengan komitmen terhadap kualitas premium, inovasi ramah lingkungan, dan pemberdayaan komunitas, serta menjadi mitra terpercaya bagi industri konstruksi global.</p>
+                <h3>MISSION</h3>
+                <ul>
+                    <li>Fokus pada Kualitas Produk dan Inovasi</li>
+                    <li>Pengelolaan Lingkungan yang Berkelanjutan</li>
+                    <li>Keunggulan Operasional dan Daya Saing Global</li>
+                    <li>Kemitraan Berorientasi Pelanggan</li>
+                    <li>Tanggung Jawab Sosial dan Keselamatan</li>
+                </ul>
+            </div>
+            <div class="about-image">
+                <img src="mining-facility.jpg" alt="Mining Facility">
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="products-section container">
+        <h2>Produk Kami</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="limestone-product.jpg" alt="Limestone">
+                <h3>Limestone</h3>
+                <p>Batu ini terbentuk secara alami dalam lingkungan laut dangkal selama jutaan tahun. Karena sifat kimia dan fisisnya, limestone sangat berguna di berbagai sektor industri.</p>
+                <h4>Jenis-Jenis Limestone:</h4>
+                <ul>
+                    <li>**Kalsit (Calcitic Limestone):** Kandungan utama: Kalsium karbonat (CaCO₃). Warna: Putih keabu-abuan. Sering digunakan untuk produksi semen dan bahan bangunan.</li>
+                    <li>**Dolomite (Dolomitic Limestone):** Kandungan utama: Kalsium magnesium karbonat (CaMg(CO₃)₂). Lebih keras dari calcitic limestone dan tahan terhadap pelapukan. Cocok untuk pupuk, penetral tanah, dan agregat bangunan.</li>
+                </ul>
+            </div>
+            <div class="product-card">
+                <img src="pyrophyllite-product.jpg" alt="Pyrophyllite">
+                <h3>Piropilit</h3>
+                <p>Piropilit adalah mineral filosilikat yang memiliki sifat unik seperti ketahanan panas tinggi, isolasi listrik yang baik, dan kelembutan. Sangat cocok untuk berbagai aplikasi industri.</p>
+                <h4>Aplikasi Piropilit:</h4>
+                <ul>
+                    <li>**Keramik:** Digunakan sebagai bahan baku dalam produksi keramik, ubin, dan porselen karena sifat refraktori dan plastisitasnya.</li>
+                    <li>**Karet dan Plastik:** Sebagai pengisi untuk meningkatkan kekuatan dan ketahanan produk karet dan plastik.</li>
+                    <li>**Cat dan Pelapis:** Memberikan sifat anti-korosi dan meningkatkan daya rekat pada cat dan pelapis.</li>
+                    <li>**Kosmetik:** Digunakan dalam bedak bayi dan produk kosmetik lainnya karena teksturnya yang lembut dan tidak abrasif.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="advantages" class="advantages-section">
+        <div class="container">
+            <h2>Keunggulan Kami</h2>
+            <div class="advantage-grid">
+                <div class="advantage-card">
+                    <i class="fas fa-award"></i>
+                    <h3>Kualitas Produk Terjamin</h3>
+                    <p>Menerapkan sistem Green Supply Chain untuk mengurangi emisi karbon sebesar 20% pada tahun 2025 dan memastikan kepatuhan terhadap sertifikasi lingkungan.</p>
+                </div>
+                <div class="advantage-card">
+                    <i class="fas fa-tags"></i>
+                    <h3>Harga Kompetitif</h3>
+                    <p>Mengurangi biaya produksi sebesar 15% dengan mengadopsi otomatisasi dan sistem alokasi sumber daya berbasis AI.</p>
+                </div>
+                <div class="advantage-card">
+                    <i class="fas fa-shipping-fast"></i>
+                    <h3>Pengiriman Cepat dan Aman</h3>
+                    <p>Menjaga tingkat kepuasan pelanggan sebesar 95% melalui survei umpan balik rutin dan solusi yang disesuaikan.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2>Hubungi Kami</h2>
+            <p>Silahkan hubungi kami melalui tombol dibawah ini atau kunjungi alamat kami.</p>
+            <a href="https://wa.me/YOUR_WHATSAPP_NUMBER" target="_blank" class="btn btn-whatsapp"><i class="fab fa-whatsapp"></i> Whatsapp</a>
+            <div class="contact-info">
+                <p><i class="fas fa-map-marker-alt"></i> Rejosari, RT 002 RW 004 Tembokrejo Gumukmas, Jember, Jawa Timur – Indonesia</p>
+                <p><i class="fas fa-envelope"></i> info@exportclubs.com</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 PT Bergas Agung Group. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
